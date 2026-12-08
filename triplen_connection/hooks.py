@@ -168,7 +168,10 @@ app_include_js = "/assets/triplen_connection/js/triplen_connection.js"
 scheduler_events = {
 	"daily": [
 		"triplen_connection.triplen_connection.doctype.caregiver_membership.caregiver_membership.set_expired_memberships"
-	]
+	],
+	"hourly": [
+		"triplen_connection.triplen_connection.doctype.job_posting.job_posting.prepare_and_enqueue_batch"
+	],
 }
 
 # Testing
